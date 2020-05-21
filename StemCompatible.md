@@ -1,8 +1,12 @@
 # StemCompatible
 
 ``` swift
-public protocol StemCompatible
+public protocol StemCompatible: class
 ```
+
+## Inheritance
+
+`class`
 
 ## Requirements
 

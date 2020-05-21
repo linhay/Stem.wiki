@@ -1,7 +1,7 @@
 # Stem
 
 ``` swift
-public class Stem<Base>
+public class Stem<Base: StemCompatible>
 ```
 
 ## Initializers

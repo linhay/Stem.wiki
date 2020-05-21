@@ -66,6 +66,12 @@ case m4a
 case opus
 ```
 
+### `pdf`
+
+``` swift
+case pdf
+```
+
 ### `png`
 
 ``` swift

@@ -1,12 +1,12 @@
 # STViewProtocol
 
 ``` swift
-public protocol STViewProtocol: UIView
+public protocol STViewProtocol: class
 ```
 
 ## Inheritance
 
-`UIView`
+`class`
 
 ## Requirements
 

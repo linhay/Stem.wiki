@@ -1,7 +1,7 @@
 # StemValue
 
 ``` swift
-public struct StemValue<Base>
+public struct StemValue<Base: StemValueCompatible>
 ```
 
 ## Initializers

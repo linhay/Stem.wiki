@@ -39,9 +39,10 @@ public static func exchange(selector: String, by newSelector: String, class clas
 
 #### Parameters
 
-  - target: - target: 被交换的方法名
-  - replace: - replace: 用于交换的方法名
+  - selector: - selector: 被交换的方法
+  - newSelector: - newSelector: 用于交换的方法
   - classType: - classType: 所属类型
+  - kind: - kind: 方法类型 | \[类方法 | 对象方法\]
 
 ### `exchange(selector:by:class:kind:)`
 
@@ -54,8 +55,9 @@ public static func exchange(selector: Selector, by newSelector: Selector, class 
 #### Parameters
 
   - selector: - selector: 被交换的方法
-  - by: - by: 用于交换的方法
+  - newSelector: - newSelector: 用于交换的方法
   - classType: - classType: 所属类型
+  - kind: - kind: 方法类型 | \[类方法 | 对象方法\]
 
 ### `classList()`
 
